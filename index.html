@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SENA | Cursos virtuales – ¡Inscríbete!</title>
+<meta name="description" content="Cursos virtuales del SENA en cinco áreas de formación. Elige tu área, escoge tu curso e inscríbete.">
+<meta name="theme-color" content="#0a4d1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎓%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Iconos (sprite SVG) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><rect x="7" y="6" width="10" height="4" rx="1"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01M16 17.5h.01"/></symbol>
+  <symbol id="i-moneda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M9.5 9.5c0-1 1-1.7 2.5-1.7s2.5.7 2.5 1.7-1 1.6-2.5 1.9-2.5.9-2.5 1.9 1 1.7 2.5 1.7 2.5-.7 2.5-1.7"/></symbol>
+  <symbol id="i-grafico" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M16 7h4v4"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 16h6"/></symbol>
+  <symbol id="i-org" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1.2"/><rect x="3" y="16" width="6" height="5" rx="1.2"/><rect x="15" y="16" width="6" height="5" rx="1.2"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+  <symbol id="i-equipo" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="8.5" r="2.5"/><path d="M17.5 14c2.2.3 3.5 2.3 3.5 5"/></symbol>
+  <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-carrito" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 8H6"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></symbol>
+  <symbol id="i-camion" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 10h4l3 3v3h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
+  <symbol id="i-caja" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 11v3h3l8 4V7L6 11z"/><path d="M18 9a4 4 0 0 1 0 6"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h10"/></symbol>
+  <symbol id="i-hoja" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></symbol>
+  <symbol id="i-nube" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1A4.5 4.5 0 0 1 17 18z"/></symbol>
+  <symbol id="i-salud" viewBox="0 0 24 24"><path d="M12 20.5s-8-4.7-8-10.6A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 8 2.5c0 5.9-8 10.6-8 10.6z"/><path d="M7.5 12.5h2.5l1.5-2.5 2 4 1.2-1.5h2"/></symbol>
+  <symbol id="i-cruz" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-birrete" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5M22 9v6"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-atras" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-abajo" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+</svg>
+
+<!-- ============ PANTALLA 1: ÁREAS ============ -->
+<section id="pantalla-1" class="pantalla activa" aria-label="Áreas de formación">
+  <div class="fondo" aria-hidden="true">
+    <span class="forma aro"    style="--s:min(34vw,300px);top:-8%;right:-6%;--t:12s"></span>
+    <span class="forma aro"    style="--s:min(22vw,170px);bottom:20%;left:-5%;--t:10s;--d:-3s"></span>
+    <span class="forma cuadro" style="--s:min(12vw,90px);top:22%;left:5%;--t:11s"></span>
+    <span class="forma cuadro" style="--s:min(9vw,64px);top:34%;right:7%;--t:9s;--d:-2s"></span>
+    <span class="forma punto"  style="--s:14px;top:30%;left:20%;--t:7s"></span>
+    <span class="forma punto"  style="--s:12px;top:12%;right:26%;--t:6s;--d:-1s"></span>
+    <span class="forma ico"    style="--s:clamp(46px,7vw,78px);top:16%;left:9%;--t:8s"><svg class="i"><use href="#i-birrete"/></svg></span>
+    <span class="forma ico"    style="--s:clamp(44px,6.5vw,72px);top:15%;right:8%;--t:9s;--d:-3s"><svg class="i"><use href="#i-monitor"/></svg></span>
+  </div>
+
+  <header class="cab">
+    <a class="logo" href="https://www.sena.edu.co" target="_blank" rel="noopener" aria-label="SENA">
+      <img class="logo-img" src="assets/sena-logo.png" alt="SENA" width="120" height="58">
+      <span class="marca" aria-hidden="true">SENA</span>
+    </a>
+    <span class="etiqueta">FORMACIÓN VIRTUAL</span>
+  </header>
+
+  <div class="centro">
+    <h1><span>¡TU FUTURO</span><span>COMIENZA HOY!</span></h1>
+    <p class="sub">Descubre nuevas oportunidades de aprendizaje, fortalece tus habilidades y prepárate para los desafíos del mundo laboral.</p>
+    <h2 class="pregunta-1">¿QUÉ ÁREA TE GUSTARÍA APRENDER?</h2>
+  </div>
+
+  <ul class="tarjetas" id="tarjetas" aria-label="Áreas de formación"></ul>
+</section>
+
+<!-- ============ PANTALLA 2: CURSOS ============ -->
+<section id="pantalla-2" class="pantalla" aria-label="Selección de curso" aria-hidden="true" inert>
+  <div class="fondo" aria-hidden="true">
+    <span class="forma aro"    style="--s:min(40vw,360px);top:-12%;right:-8%;--t:13s"></span>
+    <span class="forma aro"    style="--s:min(24vw,190px);bottom:-6%;left:-6%;--t:10s;--d:-2s"></span>
+    <span class="forma cuadro" style="--s:min(12vw,80px);bottom:22%;right:6%;--t:9s;--d:-4s"></span>
+    <span class="forma tri"    style="--s:min(9vw,56px);top:30%;left:4%;--t:12s;--d:-1s"></span>
+    <span class="forma punto"  style="--s:14px;top:20%;right:30%;--t:7s"></span>
+  </div>
+
+  <header class="barra">
+    <button type="button" class="volver" id="btn-volver"><svg class="i" aria-hidden="true"><use href="#i-atras"/></svg><span>VOLVER A LAS ÁREAS</span></button>
+    <a class="logo mini" href="https://www.sena.edu.co" target="_blank" rel="noopener" aria-label="SENA">
+      <img class="logo-img" src="assets/sena-logo.png" alt="SENA" width="90" height="44">
+      <span class="marca" aria-hidden="true">SENA</span>
+    </a>
+  </header>
+
+  <div class="p2">
+    <div class="ilus" aria-hidden="true"><div class="nuc" id="ilustracion"></div></div>
+
+    <div class="panel">
+      <span class="chip" id="f-nombre"></span>
+      <h2 class="titulo-2" id="f-titulo"></h2>
+      <p class="pregunta-2" id="lbl-curso">¿QUÉ CURSO DESEAS ESTUDIAR?</p>
+      <p class="orienta">Selecciona el curso que más se ajuste a tus intereses y comienza tu proceso de inscripción.</p>
+
+      <div class="combo" id="combo">
+        <input id="curso-input" type="text" role="combobox" autocomplete="off" spellcheck="false"
+               aria-labelledby="lbl-curso" aria-expanded="false" aria-controls="curso-lista" aria-autocomplete="list"
+               placeholder="Selecciona tu curso de interés">
+        <svg class="i flecha-combo" aria-hidden="true"><use href="#i-abajo"/></svg>
+        <ul id="curso-lista" class="lista" role="listbox" hidden></ul>
+      </div>
+      <p class="resumen" id="resumen" aria-live="polite"></p>
+
+      <div class="cta-bloque">
+        <a id="btn-inscribir" class="cta off" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+          ¡INSCRIBIRME AHORA! <svg class="i" aria-hidden="true"><use href="#i-flecha"/></svg>
+        </a>
+        <p class="nota">Tu próximo paso hacia nuevas oportunidades comienza aquí</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
